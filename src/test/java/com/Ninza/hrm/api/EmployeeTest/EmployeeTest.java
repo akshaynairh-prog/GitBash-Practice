@@ -23,6 +23,7 @@ public class EmployeeTest extends BaseAPIClass{
 		 username="Rushi" +ju.getRandomNumber(300);
 //		API Request 1==> add project inside the server 
 		ProjectPojo pObj=new ProjectPojo(projectName, "Created", "Aarati", 0);
+		System.out.println("NO NO nO NO");
 		
 		 given()
 		.spec(specRequestObj)
